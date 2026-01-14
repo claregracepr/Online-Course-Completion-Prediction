@@ -1,0 +1,2084 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0514.2217                               -->
+<workbook original-version='18.1' source-build='2025.2.0 (20252.25.0514.2217)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <_.fcp.IndividualControlFormatting.true...IndividualControlFormatting />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='online_course_engagement_data' inline='true' name='federated.0adb1xq0x8pggg1a0grxx0gpxmd8' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='online_course_engagement_data' name='textscan.1l0tn1518f3pfg1fbi33m16tl2kx'>
+            <connection class='textscan' directory='C:/Users/clare/Downloads' filename='online_course_engagement_data.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1l0tn1518f3pfg1fbi33m16tl2kx' name='online_course_engagement_data.csv' table='[online_course_engagement_data#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='UserID' ordinal='0' />
+            <column datatype='string' name='CourseCategory' ordinal='1' />
+            <column datatype='real' name='TimeSpentOnCourse' ordinal='2' />
+            <column datatype='integer' name='NumberOfVideosWatched' ordinal='3' />
+            <column datatype='integer' name='NumberOfQuizzesTaken' ordinal='4' />
+            <column datatype='real' name='QuizScores' ordinal='5' />
+            <column datatype='real' name='CompletionRate' ordinal='6' />
+            <column datatype='integer' name='DeviceType' ordinal='7' />
+            <column datatype='integer' name='CourseCompletion' ordinal='8' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[online_course_engagement_data.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>UserID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[UserID]</local-name>
+            <parent-name>[online_course_engagement_data.csv]</parent-name>
+            <remote-alias>UserID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CourseCategory</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[CourseCategory]</local-name>
+            <parent-name>[online_course_engagement_data.csv]</parent-name>
+            <remote-alias>CourseCategory</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TimeSpentOnCourse</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[TimeSpentOnCourse]</local-name>
+            <parent-name>[online_course_engagement_data.csv]</parent-name>
+            <remote-alias>TimeSpentOnCourse</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>NumberOfVideosWatched</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[NumberOfVideosWatched]</local-name>
+            <parent-name>[online_course_engagement_data.csv]</parent-name>
+            <remote-alias>NumberOfVideosWatched</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>NumberOfQuizzesTaken</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[NumberOfQuizzesTaken]</local-name>
+            <parent-name>[online_course_engagement_data.csv]</parent-name>
+            <remote-alias>NumberOfQuizzesTaken</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>QuizScores</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[QuizScores]</local-name>
+            <parent-name>[online_course_engagement_data.csv]</parent-name>
+            <remote-alias>QuizScores</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CompletionRate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[CompletionRate]</local-name>
+            <parent-name>[online_course_engagement_data.csv]</parent-name>
+            <remote-alias>CompletionRate</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>DeviceType</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[DeviceType]</local-name>
+            <parent-name>[online_course_engagement_data.csv]</parent-name>
+            <remote-alias>DeviceType</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CourseCompletion</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[CourseCompletion]</local-name>
+            <parent-name>[online_course_engagement_data.csv]</parent-name>
+            <remote-alias>CourseCompletion</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Binary label' datatype='integer' name='[Calculation_205476750594785280]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF COUNT([UserID])&gt;0 THEN 1 ELSE 0 END' />
+      </column>
+      <column caption='MINIMUM' datatype='integer' name='[Calculation_205476750595588097]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='MIN(0)' />
+      </column>
+      <column caption='One' datatype='integer' name='[Calculation_399975959186665472]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='1' />
+      </column>
+      <column caption='0 (1)' datatype='integer' name='[Calculation_793196497911119873]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='0' />
+      </column>
+      <column caption='0' datatype='integer' name='[Calculation_793196497911148547]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='0' />
+      </column>
+      <column caption='Completion Rate' datatype='real' name='[CompletionRate]' role='measure' type='quantitative' />
+      <column caption='Course Category' datatype='string' name='[CourseCategory]' role='dimension' type='nominal' />
+      <column caption='Course Completion' datatype='integer' name='[CourseCompletion]' role='measure' type='quantitative' />
+      <column aggregation='Sum' caption='Device Type' datatype='integer' name='[DeviceType]' role='dimension' type='ordinal' />
+      <column caption='Number Of Quizzes Taken' datatype='integer' name='[NumberOfQuizzesTaken]' role='measure' type='quantitative' />
+      <column caption='Number Of Videos Watched' datatype='integer' name='[NumberOfVideosWatched]' role='measure' type='quantitative' />
+      <column caption='Quiz Scores' datatype='real' name='[QuizScores]' role='measure' type='quantitative' />
+      <column aggregation='None' caption='Time Spent On Course (bin)' datatype='integer' name='[Time Spent On Course (bin)]' role='dimension' type='ordinal'>
+        <calculation class='bin' decimals='0' formula='[TimeSpentOnCourse]' peg='0' size='5' />
+      </column>
+      <column caption='Time Spent On Course' datatype='real' name='[TimeSpentOnCourse]' role='measure' type='quantitative' />
+      <column caption='User ID' datatype='integer' name='[UserID]' role='dimension' type='ordinal' />
+      <column caption='online_course_engagement_data.csv' datatype='table' name='[__tableau_internal_object_id__].[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]' role='measure' type='quantitative' />
+      <column-instance column='[CourseCategory]' derivation='None' name='[none:CourseCategory:nk]' pivot='key' type='nominal' />
+      <column-instance column='[DeviceType]' derivation='None' name='[none:DeviceType:ok]' pivot='key' type='ordinal' />
+      <column-instance column='[UserID]' derivation='None' name='[none:UserID:ok]' pivot='key' type='ordinal' />
+      <group hidden='true' name='[Exclusions (Device Type,User ID)]' name-style='unqualified' user:auto-column='exclude'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[none:DeviceType:ok]' />
+          <groupfilter function='level-members' level='[none:UserID:ok]' />
+        </groupfilter>
+      </group>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/clare/AppData/Local/Temp/TableauTemp/#TableauTemp_1v4xj2c1rk3bm318nno171dfna4l.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/11/2025 08:00:58 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>UserID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[UserID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>UserID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>online_course_engagement_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5237</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>CourseCategory</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[CourseCategory]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>CourseCategory</remote-alias>
+              <ordinal>1</ordinal>
+              <family>online_course_engagement_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>TimeSpentOnCourse</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[TimeSpentOnCourse]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>TimeSpentOnCourse</remote-alias>
+              <ordinal>2</ordinal>
+              <family>online_course_engagement_data.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5237</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>NumberOfVideosWatched</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[NumberOfVideosWatched]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>NumberOfVideosWatched</remote-alias>
+              <ordinal>3</ordinal>
+              <family>online_course_engagement_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>21</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>NumberOfQuizzesTaken</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[NumberOfQuizzesTaken]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>NumberOfQuizzesTaken</remote-alias>
+              <ordinal>4</ordinal>
+              <family>online_course_engagement_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>11</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>QuizScores</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[QuizScores]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>QuizScores</remote-alias>
+              <ordinal>5</ordinal>
+              <family>online_course_engagement_data.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5237</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>CompletionRate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[CompletionRate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>CompletionRate</remote-alias>
+              <ordinal>6</ordinal>
+              <family>online_course_engagement_data.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5237</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>DeviceType</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[DeviceType]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>DeviceType</remote-alias>
+              <ordinal>7</ordinal>
+              <family>online_course_engagement_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>CourseCompletion</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[CourseCompletion]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>CourseCompletion</remote-alias>
+              <ordinal>8</ordinal>
+              <family>online_course_engagement_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:DeviceType:ok]' type='palette'>
+            <map to='#305d8a'>
+              <bucket>0</bucket>
+            </map>
+            <map to='#72a3c9'>
+              <bucket>1</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:CourseCategory:nk]' type='palette'>
+            <map to='#2a5783'>
+              <bucket>&quot;Programming&quot;</bucket>
+            </map>
+            <map to='#4878a6'>
+              <bucket>&quot;Business&quot;</bucket>
+            </map>
+            <map to='#6394be'>
+              <bucket>&quot;Science&quot;</bucket>
+            </map>
+            <map to='#89b8da'>
+              <bucket>&quot;Arts&quot;</bucket>
+            </map>
+            <map to='#b9ddf1'>
+              <bucket>&quot;Health&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='online_course_engagement_data.csv' id='online_course_engagement_data.csv_56F128244CF142B5B3576FA647332737'>
+            <properties context=''>
+              <relation connection='textscan.1l0tn1518f3pfg1fbi33m16tl2kx' name='online_course_engagement_data.csv' table='[online_course_engagement_data#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='UserID' ordinal='0' />
+                  <column datatype='string' name='CourseCategory' ordinal='1' />
+                  <column datatype='real' name='TimeSpentOnCourse' ordinal='2' />
+                  <column datatype='integer' name='NumberOfVideosWatched' ordinal='3' />
+                  <column datatype='integer' name='NumberOfQuizzesTaken' ordinal='4' />
+                  <column datatype='real' name='QuizScores' ordinal='5' />
+                  <column datatype='real' name='CompletionRate' ordinal='6' />
+                  <column datatype='integer' name='DeviceType' ordinal='7' />
+                  <column datatype='integer' name='CourseCompletion' ordinal='8' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Average Quiz Scores by Course Category'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#ffffff' fontname='Tableau Semibold' fontsize='12'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='online_course_engagement_data' name='federated.0adb1xq0x8pggg1a0grxx0gpxmd8' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0adb1xq0x8pggg1a0grxx0gpxmd8'>
+            <column caption='Course Category' datatype='string' name='[CourseCategory]' role='dimension' type='nominal' />
+            <column caption='Quiz Scores' datatype='real' name='[QuizScores]' role='measure' type='quantitative' />
+            <column-instance column='[QuizScores]' derivation='Avg' name='[avg:QuizScores:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[CourseCategory]' derivation='None' name='[none:CourseCategory:nk]' pivot='key' type='nominal' />
+            <column-instance column='[QuizScores]' derivation='Sum' name='[sum:QuizScores:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[avg:QuizScores:qk]' shelf='columns' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='height' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' value='10' />
+            <format attr='tick-color' scope='rows' value='#00000000' />
+            <format attr='tick-color' scope='cols' value='#00000000' />
+            <format attr='stroke-size' scope='cols' value='1' />
+            <format attr='line-visibility' scope='cols' value='on' />
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+            <format attr='stroke-size' scope='rows' value='1' />
+            <format attr='line-visibility' scope='rows' value='on' />
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+            <format attr='stroke-color' scope='rows' value='#1b1b1b' />
+            <format attr='stroke-color' scope='cols' value='#000000' />
+            <format attr='width' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[avg:QuizScores:qk]' value='64' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='border-width' value='0' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='band-color' scope='rows' value='#00000000' />
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='field-labels'>
+            <format attr='font-size' value='10' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-family' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[avg:QuizScores:qk]' value='Tableau Medium' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:QuizScores:qk]' palette='blue_teal_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='band-color' scope='rows' value='#00000000' />
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='band-size' scope='rows' value='1' />
+            <format attr='background-color' value='#4f4f75' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#ffffff' />
+            <format attr='font-family' value='Tableau Medium' />
+          </style-rule>
+          <style-rule element='caption'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#4f4f75' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:QuizScores:qk]' />
+              <text column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:QuizScores:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1.5382320880889893' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[avg:QuizScores:qk]</rows>
+        <cols>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]</cols>
+      </table>
+      <simple-id uuid='{1A14F9B5-45FA-4FD6-A94E-8179DBEE182C}' />
+    </worksheet>
+    <worksheet name='Course category distribution'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#ffffff' fontname='Tableau Semibold'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='online_course_engagement_data' name='federated.0adb1xq0x8pggg1a0grxx0gpxmd8' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0adb1xq0x8pggg1a0grxx0gpxmd8'>
+            <column caption='Course Category' datatype='string' name='[CourseCategory]' role='dimension' type='nominal' />
+            <column caption='Course Completion' datatype='integer' name='[CourseCompletion]' role='measure' type='quantitative' />
+            <column-instance column='[CourseCategory]' derivation='None' name='[none:CourseCategory:nk]' pivot='key' type='nominal' />
+            <column-instance column='[CourseCompletion]' derivation='Sum' name='[sum:CourseCompletion:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-size' value='6' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='band-color' scope='rows' value='#00000000' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='band-color' scope='rows' value='#00000000' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='band-size' scope='rows' value='1' />
+            <format attr='background-color' value='#4f4f75' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-size' value='8' />
+            <format attr='color' value='#f5f5f5' />
+            <format attr='font-family' value='Tableau Light' />
+          </style-rule>
+          <style-rule element='caption'>
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#4f4f75' />
+          </style-rule>
+          <style-rule element='legend'>
+            <format attr='font-family' value='Tableau Medium' />
+            <format attr='font-style' value='normal' />
+            <format attr='font-size' value='9' />
+            <format attr='color' value='#000000' />
+            <format attr='background-color' value='#4f4f75' />
+          </style-rule>
+          <style-rule element='legend-title'>
+            <_.fcp.IndividualControlFormatting.true...format attr='font-family' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' id='legend-color' value='Tableau Medium' />
+            <_.fcp.IndividualControlFormatting.true...format attr='font-size' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' id='legend-color' value='9' />
+            <_.fcp.IndividualControlFormatting.true...format attr='color' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' id='legend-color' value='#ffffff' />
+            <format attr='font-family' value='Tableau Medium' />
+            <format attr='font-size' value='9' />
+            <format attr='text-align' value='auto' />
+            <format attr='color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' />
+              <wedge-size column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CourseCompletion:qk]' />
+              <size column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CourseCompletion:qk]' />
+              <text column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CourseCompletion:qk]' />
+              <text column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontname='Tableau Semibold'><![CDATA[<[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CourseCompletion:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontname='Tableau Semibold'><![CDATA[<[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1.813093900680542' />
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#000000' />
+                <format attr='mark-transparency' value='255' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+        <mark-labels>
+          <mark-label id='0'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]</field>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CourseCompletion:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;Science&quot;</value>
+                <value>710</value>
+              </tuple>
+            </tuple-reference>
+            <label-position x='38' y='-57' />
+          </mark-label>
+          <mark-label id='1'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]</field>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CourseCompletion:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;Programming&quot;</value>
+                <value>735</value>
+              </tuple>
+            </tuple-reference>
+            <label-position x='66' y='31' />
+          </mark-label>
+          <mark-label id='2'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]</field>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CourseCompletion:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;Health&quot;</value>
+                <value>691</value>
+              </tuple>
+            </tuple-reference>
+            <label-position x='1' y='68' />
+          </mark-label>
+          <mark-label id='3'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]</field>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CourseCompletion:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;Business&quot;</value>
+                <value>733</value>
+              </tuple>
+            </tuple-reference>
+            <label-position x='-62' y='27' />
+          </mark-label>
+          <mark-label id='4'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]</field>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CourseCompletion:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;Arts&quot;</value>
+                <value>699</value>
+              </tuple>
+            </tuple-reference>
+            <label-position x='-43' y='-58' />
+          </mark-label>
+        </mark-labels>
+      </table>
+      <simple-id uuid='{30F031E8-ECB3-4B94-9971-F5ECE3E6DD26}' />
+    </worksheet>
+    <worksheet name='HeatMap'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#ffffff' fontname='Tableau Semibold'>Device Usage Across Course Categories</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='online_course_engagement_data' name='federated.0adb1xq0x8pggg1a0grxx0gpxmd8' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0adb1xq0x8pggg1a0grxx0gpxmd8'>
+            <column caption='Course Category' datatype='string' name='[CourseCategory]' role='dimension' type='nominal' />
+            <column aggregation='Sum' caption='Device Type' datatype='integer' name='[DeviceType]' role='dimension' type='ordinal' />
+            <column caption='User ID' datatype='integer' name='[UserID]' role='dimension' type='ordinal' />
+            <column-instance column='[UserID]' derivation='Count' name='[cnt:UserID:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[CourseCategory]' derivation='None' name='[none:CourseCategory:nk]' pivot='key' type='nominal' />
+            <column-instance column='[DeviceType]' derivation='None' name='[none:DeviceType:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='tick-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:DeviceType:ok]' value='250' />
+            <format attr='height' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' value='21' />
+            <format attr='border-width' value='1' />
+            <format attr='border-color' value='#648baa' />
+            <format attr='border-style' value='solid' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' data-class='subtotal' value='0' />
+            <format attr='band-color' scope='rows' value='#4f4f75' />
+            <format attr='background-color' value='#4f4f75' />
+            <format attr='band-color' scope='cols' value='#4f4f75' />
+            <format attr='border-color' value='#648baa' />
+            <format attr='border-style' value='solid' />
+          </style-rule>
+          <style-rule element='field-labels'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='background-color' value='#4f4f75' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-family' scope='rows' value='Tableau Semibold' />
+            <format attr='color' scope='rows' value='#ffffff' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[cnt:UserID:qk]' palette='blue_teal_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='band-color' scope='cols' value='#4f4f75' />
+            <format attr='band-color' scope='rows' value='#4f4f75' />
+            <format attr='background-color' value='#4f4f75' />
+            <format attr='border-width' value='1' />
+            <format attr='border-color' value='#648baa' />
+            <format attr='border-style' value='solid' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#4f4f75' />
+            <format attr='band-size' scope='rows' value='1' />
+            <format attr='band-size' scope='cols' value='1' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-color' scope='rows' value='#648baa' />
+            <format attr='stroke-color' scope='cols' value='#648baa' />
+            <format attr='line-visibility' scope='cols' value='on' />
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+            <format attr='stroke-size' scope='rows' value='1' />
+            <format attr='line-visibility' scope='rows' value='on' />
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#4f4f75' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[cnt:UserID:qk]' />
+              <text column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[cnt:UserID:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='size' value='1.4612706899642944' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]</rows>
+        <cols>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:DeviceType:ok]</cols>
+      </table>
+      <simple-id uuid='{64AE5135-8A01-43CA-A913-7EE29C8D8E25}' />
+    </worksheet>
+    <worksheet name='Histogram (Time spend distribution)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#ffffff' fontname='Tableau Semibold'>Time Spend Distribution </run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='online_course_engagement_data' name='federated.0adb1xq0x8pggg1a0grxx0gpxmd8' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0adb1xq0x8pggg1a0grxx0gpxmd8'>
+            <column aggregation='None' caption='Time Spent On Course (bin)' datatype='integer' name='[Time Spent On Course (bin)]' role='dimension' type='ordinal'>
+              <calculation class='bin' decimals='0' formula='[TimeSpentOnCourse]' peg='0' size='5' />
+            </column>
+            <column caption='Time Spent On Course' datatype='real' name='[TimeSpentOnCourse]' role='measure' type='quantitative' />
+            <column caption='User ID' datatype='integer' name='[UserID]' role='dimension' type='ordinal' />
+            <column-instance column='[UserID]' derivation='Count' name='[cnt:UserID:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Time Spent On Course (bin)]' derivation='None' name='[none:Time Spent On Course (bin):ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+            <format attr='tick-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+            <format attr='background-color' value='#4f4f75' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#4f4f75' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Light' />
+            <format attr='color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#4f4f75' />
+            <format attr='border-width' value='1' />
+            <format attr='border-color' value='#4f4f75' />
+            <format attr='border-style' value='solid' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.7691160440444946' />
+                <format attr='mark-color' value='#648baa' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[cnt:UserID:qk]</rows>
+        <cols>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:Time Spent On Course (bin):ok]</cols>
+        <show-full-range>
+          <column>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[Time Spent On Course (bin)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{25400AF4-6C4D-4A50-AD63-D3DAD1456D5A}' />
+    </worksheet>
+    <worksheet name='KPI'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='online_course_engagement_data' name='federated.0adb1xq0x8pggg1a0grxx0gpxmd8' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0adb1xq0x8pggg1a0grxx0gpxmd8'>
+            <column caption='Course Completion' datatype='integer' name='[CourseCompletion]' role='measure' type='quantitative' />
+            <column caption='Number Of Quizzes Taken' datatype='integer' name='[NumberOfQuizzesTaken]' role='measure' type='quantitative' />
+            <column caption='Quiz Scores' datatype='real' name='[QuizScores]' role='measure' type='quantitative' />
+            <column caption='Time Spent On Course' datatype='real' name='[TimeSpentOnCourse]' role='measure' type='quantitative' />
+            <column-instance column='[CourseCompletion]' derivation='Sum' name='[sum:CourseCompletion:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[NumberOfQuizzesTaken]' derivation='Sum' name='[sum:NumberOfQuizzesTaken:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[QuizScores]' derivation='Sum' name='[sum:QuizScores:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[TimeSpentOnCourse]' derivation='Sum' name='[sum:TimeSpentOnCourse:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CourseCompletion:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:NumberOfQuizzesTaken:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:QuizScores:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:TimeSpentOnCourse:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='color' value='#ffffff' />
+            <format attr='font-size' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[:Measure Names]' value='11' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' data-class='subtotal' value='0' />
+            <format attr='border-style' data-class='subtotal' value='none' />
+            <format attr='background-color' value='#4f4f75' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-size' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[:Measure Names]' value='12' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='subtotal' value='0' />
+            <format attr='border-style' data-class='subtotal' value='none' />
+            <format attr='background-color' value='#4f4f75' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#3f3f5d' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#ffffff' />
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='font-size' value='20' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='font-size' value='20' />
+          </style-rule>
+          <style-rule element='tooltip'>
+            <format attr='font-family' value='Tableau Semibold' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[Multiple Values]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{802E373D-4CAF-496C-AAAD-EAD72F4A7446}' />
+    </worksheet>
+    <worksheet name='course completion  by course(lollipop chart)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#ffffff' fontname='Tableau Semibold'>Course Completion By Course</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='online_course_engagement_data' name='federated.0adb1xq0x8pggg1a0grxx0gpxmd8' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0adb1xq0x8pggg1a0grxx0gpxmd8'>
+            <column caption='Completion Rate' datatype='real' name='[CompletionRate]' role='measure' type='quantitative' />
+            <column caption='Course Category' datatype='string' name='[CourseCategory]' role='dimension' type='nominal' />
+            <column-instance column='[CourseCategory]' derivation='None' name='[none:CourseCategory:nk]' pivot='key' type='nominal' />
+            <column-instance column='[CompletionRate]' derivation='Sum' name='[sum:CompletionRate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' direction='DESC' using='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CompletionRate:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='1' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CompletionRate:qk]' field-type='quantitative' fold='true' scope='cols' type='space' />
+            <format attr='display' class='0' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CompletionRate:qk]' scope='cols' value='false' />
+            <format attr='display' class='1' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CompletionRate:qk]' scope='cols' value='false' />
+            <format attr='tick-color' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CompletionRate:qk]' value='#00000000' />
+            <format attr='tick-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' value='24' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='total' scope='rows' value='0' />
+            <format attr='border-style' data-class='total' scope='rows' value='none' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#4f4f75' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#ffffff' />
+            <format attr='font-family' value='Tableau Medium' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#4f4f75' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#75a1c7' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CompletionRate:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='0.61469614505767822' />
+                <format attr='mark-color' value='#648baa' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CompletionRate:qk]' x-index='1'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.5492265224456787' />
+                <format attr='mark-color' value='#75a1c7' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]</rows>
+        <cols>([federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CompletionRate:qk] + [federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CompletionRate:qk])</cols>
+      </table>
+      <simple-id uuid='{DCF412F0-9630-41E2-8C6E-A5BBE32F4505}' />
+    </worksheet>
+    <worksheet name='device type vs user count'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontcolor='#ffffff' fontname='Tableau Semibold' fontsize='12'>Device Usage Distribution</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='online_course_engagement_data' name='federated.0adb1xq0x8pggg1a0grxx0gpxmd8' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0adb1xq0x8pggg1a0grxx0gpxmd8'>
+            <column caption='One' datatype='integer' name='[Calculation_399975959186665472]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='1' />
+            </column>
+            <column caption='0' datatype='integer' name='[Calculation_793196497911148547]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='0' />
+            </column>
+            <column aggregation='Sum' caption='Device Type' datatype='integer' name='[DeviceType]' role='dimension' type='ordinal' />
+            <column caption='User ID' datatype='integer' name='[UserID]' role='dimension' type='ordinal' />
+            <column-instance column='[UserID]' derivation='CountD' name='[ctd:UserID:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[DeviceType]' derivation='None' name='[none:DeviceType:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[UserID]' derivation='None' name='[none:UserID:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Calculation_399975959186665472]' derivation='Sum' name='[sum:Calculation_399975959186665472:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_793196497911148547]' derivation='Sum' name='[sum:Calculation_793196497911148547:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[Exclusions (Device Type,User ID)]'>
+            <groupfilter function='except' user:ui-domain='database' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='crossjoin'>
+                <groupfilter function='level-members' level='[none:DeviceType:ok]' />
+                <groupfilter function='level-members' level='[none:UserID:ok]' />
+              </groupfilter>
+              <groupfilter function='crossjoin'>
+                <groupfilter function='member' level='[none:DeviceType:ok]' member='0' />
+                <groupfilter function='union'>
+                  <groupfilter function='member' level='[none:UserID:ok]' member='1' />
+                  <groupfilter function='member' level='[none:UserID:ok]' member='996' />
+                </groupfilter>
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:DeviceType:ok]' direction='ASC'>
+            <dictionary>
+              <bucket>0</bucket>
+              <bucket>1</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[Exclusions (Device Type,User ID)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:Calculation_793196497911148547:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+            <format attr='display' class='0' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[ctd:UserID:qk]' scope='rows' value='false' />
+            <format attr='display' class='0' field='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:Calculation_793196497911148547:qk]' scope='rows' value='false' />
+            <format attr='tick-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#4f4f75' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+            <format attr='div-level' scope='rows' value='2' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#4f4f75' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='4.3685784339904785' />
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#aaaaff' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[ctd:UserID:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:DeviceType:ok]' />
+              <text column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:UserID:ok]' />
+              <text column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:DeviceType:ok]' />
+              <text column='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:Calculation_399975959186665472:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run>&lt;</run>
+                <run>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:DeviceType:ok]</run>
+                <run>&gt;</run>
+                <run>Æ&#10;</run>
+                <run><![CDATA[<[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:Calculation_399975959186665472:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='datalabel'>
+                <format attr='color-mode' value='auto' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='size' value='3.0828728675842285' />
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#aaaaff' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:Calculation_793196497911148547:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1.5272375345230103' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-color' value='#4f4f75' />
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#aaaaff' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[ctd:UserID:qk] + [federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:Calculation_793196497911148547:qk])</rows>
+        <cols />
+        <mark-labels>
+          <mark-label id='0' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields>
+                    <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[ctd:UserID:qk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[ctd:UserID:qk]</field>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:DeviceType:ok]</field>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:UserID:ok]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>1</value>
+                <value>1</value>
+                <value>8171</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='1' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields>
+                    <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[ctd:UserID:qk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[ctd:UserID:qk]</field>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:DeviceType:ok]</field>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:UserID:ok]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>1</value>
+                <value>0</value>
+                <value>4654</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+          <mark-label id='2' label-state='off'>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields>
+                    <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[ctd:UserID:qk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[ctd:UserID:qk]</field>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:DeviceType:ok]</field>
+                  <field>[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:UserID:ok]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>1</value>
+                <value>1</value>
+                <value>6701</value>
+              </tuple>
+            </tuple-reference>
+          </mark-label>
+        </mark-labels>
+      </table>
+      <simple-id uuid='{80ADB2A9-9FD5-4D4D-B528-30034B965955}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='ONLINE COURSE ENGAGEMENT DASHBOARD'>
+      <style />
+      <size sizing-mode='automatic' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98002' id='7' param='vert' type-v2='layout-flow' w='99034' x='483' y='999'>
+            <zone h='98002' id='5' type-v2='layout-basic' w='99034' x='483' y='999' />
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='93758' id='3' is-scaled='1' param='C:/Users/clare/Downloads/template.png' type-v2='bitmap' w='95112' x='1448' y='4994' />
+        <zone h='7990' id='9' type-v2='text' w='59747' x='15148' y='5868'>
+          <formatted-text>
+            <run fontcolor='#ffffff' fontname='Tableau Bold' fontsize='22'>ONLINE COURSE ENGAGEMENT ANALYSIS DASHBOARD</run>
+          </formatted-text>
+        </zone>
+        <zone h='14232' id='10' name='KPI' show-title='false' w='79541' x='9053' y='14357' />
+        <zone h='27341' id='11' name='course completion  by course(lollipop chart)' w='57031' x='31986' y='70412' />
+        <zone h='38951' id='12' name='Average Quiz Scores by Course Category' w='26976' x='61798' y='29963' />
+        <zone h='39076' id='14' name='Course category distribution' w='23476' x='8932' y='29838' />
+        <zone h='5368' id='15' name='Course category distribution' pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CourseCompletion:qk]' type-v2='size' w='6518' x='25890' y='36080' />
+        <zone h='15855' id='16' name='Course category distribution' pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' type-v2='color' w='4526' x='8992' y='36080' />
+        <zone h='39201' id='17' name='Histogram (Time spend distribution)' w='28304' x='33011' y='29713' />
+        <zone h='27840' id='18' name='HeatMap' w='22390' x='9053' y='70287' />
+        <zone h='4494' id='19' name='HeatMap' pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[cnt:UserID:qk]' type-v2='color' w='8449' x='22993' y='75406' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='2100' minheight='2100' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='23' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98002' id='22' param='vert' type-v2='layout-flow' w='99034' x='483' y='999'>
+                <zone fixed-size='280' h='93758' id='3' is-fixed='true' is-scaled='1' param='C:/Users/clare/Downloads/template.png' type-v2='bitmap' w='95112' x='1448' y='4994'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='7990' id='9' type-v2='text' w='59747' x='15148' y='5868'>
+                  <formatted-text>
+                    <run fontcolor='#ffffff' fontname='Tableau Bold' fontsize='22'>ONLINE COURSE ENGAGEMENT ANALYSIS DASHBOARD</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='114' h='14232' id='10' is-fixed='true' name='KPI' show-title='false' w='79300' x='9294' y='14357'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39201' id='17' is-fixed='true' name='Histogram (Time spend distribution)' w='28304' x='33011' y='29713'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39076' id='14' is-fixed='true' name='Course category distribution' w='23476' x='8932' y='29838'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='5368' id='15' name='Course category distribution' pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CourseCompletion:qk]' type-v2='size' w='6518' x='25890' y='36080'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='15855' id='16' name='Course category distribution' pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' type-v2='color' w='4526' x='8992' y='36080'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='38951' id='12' is-fixed='true' name='Average Quiz Scores by Course Category' w='26976' x='61798' y='29963'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='223' h='27840' id='18' is-fixed='true' name='HeatMap' w='22390' x='9053' y='70287'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='4494' id='19' name='HeatMap' pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[cnt:UserID:qk]' type-v2='color' w='8449' x='22993' y='75406'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='219' h='27341' id='11' is-fixed='true' name='course completion  by course(lollipop chart)' w='57031' x='31986' y='70412'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{FFB0D322-031D-422E-948A-CA85EFA2D4C5}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='SAMPLE ONLINE COURSE ENGAGEMENT DASHBOARD'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#ffffff' fontname='Tableau Bold' fontsize='22'>ONLINE COURSE ENGAGEMENT ANALYSIS DASHBOARD</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#434364' />
+        </style-rule>
+        <style-rule element='dash-title'>
+          <format attr='background-color' value='#4f4f75' />
+        </style-rule>
+      </style>
+      <size maxheight='901' maxwidth='1857' minheight='801' minwidth='1657' sizing-mode='range' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98002' id='5' param='vert' type-v2='layout-flow' w='99034' x='483' y='999'>
+            <zone h='7241' id='7' type-v2='title' w='99034' x='483' y='999'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='90761' id='6' type-v2='layout-basic' w='99034' x='483' y='8240' />
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='16854' id='8' name='KPI' show-title='false' w='67894' x='604' y='9238' />
+        <zone h='45568' id='9' name='Histogram (Time spend distribution)' w='33011' x='604' y='51935' />
+        <zone h='41823' id='10' name='Course category distribution' w='30175' x='68799' y='8864' />
+        <zone h='15855' id='12' name='Course category distribution' pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' type-v2='color' w='7725' x='69040' y='15356' />
+        <zone h='25218' id='13' name='course completion  by course(lollipop chart)' w='29753' x='664' y='26841' />
+        <zone h='45568' id='14' name='Average Quiz Scores by Course Category' w='35788' x='63186' y='51935' />
+        <zone h='4994' id='15' name='Average Quiz Scores by Course Category' pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:QuizScores:qk]' type-v2='color' w='11768' x='87266' y='52310' />
+        <zone h='45568' id='16' name='device type vs user count' w='28304' x='34218' y='52060' />
+        <zone h='8365' id='17' name='device type vs user count' pane-specification-id='1' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:DeviceType:ok]' type-v2='color' w='5673' x='56608' y='57303' />
+        <zone h='26717' id='18' name='HeatMap' w='37538' x='30960' y='26592' />
+        <zone h='5368' id='19' name='HeatMap' pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[cnt:UserID:qk]' type-v2='color' w='9053' x='59143' y='26717' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run fontalignment='1' fontcolor='#ffffff' fontname='Tableau Bold' fontsize='22'>ONLINE COURSE ENGAGEMENT ANALYSIS DASHBOARD</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='2150' minheight='2150' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='25' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98002' id='24' param='vert' type-v2='layout-flow' w='99034' x='483' y='999'>
+                <zone h='7241' id='7' type-v2='title' w='99034' x='483' y='999'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='41823' id='10' is-fixed='true' name='Course category distribution' w='30175' x='68799' y='8864'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='15855' id='12' name='Course category distribution' pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' type-v2='color' w='7725' x='69040' y='15356'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='152' h='16854' id='8' is-fixed='true' name='KPI' show-title='false' w='67894' x='604' y='9238'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='240' h='26717' id='18' is-fixed='true' name='HeatMap' w='37538' x='30960' y='26592'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='5368' id='19' name='HeatMap' pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[cnt:UserID:qk]' type-v2='color' w='9053' x='59143' y='26717'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='227' h='25218' id='13' is-fixed='true' name='course completion  by course(lollipop chart)' w='29753' x='664' y='26841'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='45568' id='9' is-fixed='true' name='Histogram (Time spend distribution)' w='33011' x='604' y='51935'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='45568' id='14' is-fixed='true' name='Average Quiz Scores by Course Category' w='35788' x='63186' y='51935'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='4994' id='15' name='Average Quiz Scores by Course Category' pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:QuizScores:qk]' type-v2='color' w='11768' x='87266' y='52310'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='45568' id='16' is-fixed='true' name='device type vs user count' w='28304' x='34218' y='52060'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8365' id='17' name='device type vs user count' pane-specification-id='1' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:DeviceType:ok]' type-v2='color' w='5673' x='56608' y='57303'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{F4B40217-4FC9-41A3-A4F3-25C7FB5B1F3C}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='project'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontalignment='1' fontcolor='#ffffff' fontname='Tableau Bold' fontsize='22'>&lt;Sheet Name&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#666666' />
+        </style-rule>
+        <style-rule element='dash-title'>
+          <format attr='font-family' value='Tableau Semibold' />
+          <format attr='color' value='#e6e6e6' />
+          <format attr='text-align' value='center' />
+          <format attr='background-color' value='#898989' />
+          <format attr='border-style' value='solid' />
+        </style-rule>
+        <style-rule element='dash-subtitle'>
+          <format attr='color' value='#d4d4d4' />
+        </style-rule>
+      </style>
+      <size maxheight='801' maxwidth='1557' minheight='801' minwidth='1557' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='93008' id='6' param='vert' type-v2='layout-flow' w='98972' x='514' y='5993'>
+            <zone h='93008' id='4' type-v2='layout-basic' w='98972' x='514' y='5993'>
+              <zone h='93008' id='7' type-v2='layout-basic' w='98972' x='514' y='5993' />
+            </zone>
+          </zone>
+          <zone h='4994' id='8' type-v2='title' w='98972' x='514' y='999'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='18976' id='9' name='KPI' show-title='false' w='71860' x='206' y='10112' />
+        <zone h='44320' id='10' name='Course category distribution' w='33288' x='2883' y='26342' />
+        <zone h='15855' id='12' name='Course category distribution' pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' type-v2='color' w='9609' x='1373' y='37953' />
+        <zone h='50312' id='13' name='Average Quiz Scores by Course Category' w='33288' x='30474' y='27091' />
+        <zone h='10986' id='14' name='Average Quiz Scores by Course Category' pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:QuizScores:qk]' type-v2='color' w='9570' x='59345' y='25218' />
+        <zone h='38202' id='15' name='course completion  by course(lollipop chart)' w='33288' x='824' y='74782' />
+        <zone h='37703' id='16' name='device type vs user count' w='33288' x='66438' y='61423' />
+        <zone h='7990' id='17' name='device type vs user count' pane-specification-id='1' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:DeviceType:ok]' type-v2='color' w='9609' x='92038' y='62172' />
+        <zone h='52809' id='18' name='Histogram (Time spend distribution)' w='29994' x='69942' y='6617' />
+        <zone h='21598' id='19' name='HeatMap' w='17213' x='49839' y='77778' />
+        <zone h='10986' id='20' name='HeatMap' pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[cnt:UserID:qk]' type-v2='color' w='8992' x='64547' y='62172' />
+      </zones>
+      <simple-id uuid='{C15D7323-539F-4509-8C38-7BA44BFE2CB3}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='37'>
+    <window class='worksheet' name='Course category distribution'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:CourseCompletion:qk]' type='size' />
+            <card pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:CourseCategory:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{58C7F0C3-AD78-4E47-8CB9-B03EA5E27422}' />
+    </window>
+    <window class='worksheet' name='Average Quiz Scores by Course Category'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[sum:QuizScores:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{28C0B1B6-76C0-4184-A3CC-C35B04178D1C}' />
+    </window>
+    <window class='worksheet' name='KPI'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{96A583B4-C9B6-4A89-A516-3D95ED741E80}' />
+    </window>
+    <window class='worksheet' name='HeatMap'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[cnt:UserID:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{9E21F40C-7E02-4412-B533-AFE4F6D60359}' />
+    </window>
+    <window class='dashboard' name='project'>
+      <viewpoints>
+        <viewpoint name='Average Quiz Scores by Course Category'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Course category distribution'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='HeatMap'>
+          <zoom type='entire-view' />
+          <floating-toolbar-visibility value='2' />
+        </viewpoint>
+        <viewpoint name='Histogram (Time spend distribution)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='course completion  by course(lollipop chart)' />
+        <viewpoint name='device type vs user count'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='19' />
+      <simple-id uuid='{2304B993-1ED7-47CD-970E-DFF62E9914FC}' />
+    </window>
+    <window class='worksheet' name='Histogram (Time spend distribution)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{0359D0A9-3895-4177-9C46-708F63D0FFBD}' />
+    </window>
+    <window class='worksheet' name='device type vs user count'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.0adb1xq0x8pggg1a0grxx0gpxmd8].[none:DeviceType:ok]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{7E76278D-A41C-40CA-9DFA-FF0C29693661}' />
+    </window>
+    <window class='worksheet' name='course completion  by course(lollipop chart)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A87D88A3-41C4-4916-843D-4CB03FD0EE26}' />
+    </window>
+    <window class='dashboard' name='SAMPLE ONLINE COURSE ENGAGEMENT DASHBOARD'>
+      <viewpoints>
+        <viewpoint name='Average Quiz Scores by Course Category'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Course category distribution'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='HeatMap'>
+          <floating-toolbar-visibility value='2' />
+        </viewpoint>
+        <viewpoint name='Histogram (Time spend distribution)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='course completion  by course(lollipop chart)' />
+        <viewpoint name='device type vs user count'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='7' />
+      <simple-id uuid='{842FEC5E-2247-4CA8-9E2A-1C1BCC4BDE7B}' />
+    </window>
+    <window class='dashboard' maximized='true' name='ONLINE COURSE ENGAGEMENT DASHBOARD'>
+      <viewpoints>
+        <viewpoint name='Average Quiz Scores by Course Category'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Course category distribution'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='HeatMap'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Histogram (Time spend distribution)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='course completion  by course(lollipop chart)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='10' />
+      <simple-id uuid='{2E1DFC6A-1FD1-4B4F-A322-8A118B50CA4B}' />
+    </window>
+  </windows>
+</workbook>
